@@ -1,2 +1,2 @@
-Welcome to the TraficSimulator wiki!
+Welcome to the TraficSimulator wiki!;
 #coucou
